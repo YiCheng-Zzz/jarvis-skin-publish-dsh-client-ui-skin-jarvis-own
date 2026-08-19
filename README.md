@@ -12,7 +12,7 @@ Jarvis 蓝色科技风皮肤（**自有 scope 版**）—— DeepSeek Harness We
 ## 安装
 
 ```powershell
-dsh plugin --profile web add https://github.com/YiCheng-Zzz/dsh-client-ui-skin-jarvis-own.git
+dsh plugin --profile web add https://github.com/YiCheng-Zzz/jarvis-skin-publish-dsh-client-ui-skin-jarvis-own.git
 ```
 
 安装后皮肤随 bundle 接线自动激活，**重启 `dsh web` 后生效**（manifest 级接线只在启动时读取）。
